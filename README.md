@@ -2,6 +2,7 @@
 
 HR policy assistant built for **Fuzionest Private Limited — Internship Task 2**.
 
+**Live App:** https://thunai-hr-assist.streamlit.app/  
 **Demo Link:** 
 
 Two AI agents communicate using lightweight Agent-to-Agent (A2A) messages to answer employee HR policy questions with verifiable sources:
