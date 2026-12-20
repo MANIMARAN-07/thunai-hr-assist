@@ -1,0 +1,17 @@
+.env
+.env.local
+*.key
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+.pytest_cache/
+chroma_db/
+.vscode/settings.json
+.DS_Store
+Thumbs.db
+data/*_raw.md

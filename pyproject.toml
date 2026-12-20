@@ -1,0 +1,33 @@
+[project]
+name = "thunai-hr-assist"
+version = "0.1.0"
+description = "HR policy RAG assistant with two-agent A2A verification"
+readme = "README.md"
+authors = [
+    { name = "MANIMARAN-07", email = "manimaranayyappan555@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.5.9",
+    "fastapi>=0.168.3",
+    "ipykernel>=7.4.0",
+    "jupyter>=1.1.1",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.9.5",
+    "langchain-groq>=1.2.1",
+    "langchain-text-splitters>=1.2.0",
+    "pydantic>=2.14.4",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "sentence-transformers>=6.3.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.58.0",
+]
+
+[project.scripts]
+thunai-hr-assist = "thunai_hr_assist:main"
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
